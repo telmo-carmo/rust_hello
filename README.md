@@ -77,4 +77,6 @@ npx httpyac send x.http --line 15
 
 curl -f https://zed.dev/install.sh | ZED_VERSION=1.24.3 sh
 
-Latest Win ZED version is 1.27 on 06-11-2027
+ or on Ubuntu 22:
+$  WAYLAND_DISPLAY=""  zed . &
+ 
