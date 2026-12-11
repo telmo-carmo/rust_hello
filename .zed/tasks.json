@@ -1,28 +1,7 @@
 [
   {
-    "label": "Run this HTTP Request",
-    "command": "httpyac",
-    "args": [
-      "send",
-      "--line",
-      "$ZED_ROW",
-      "$ZED_FILE"
-    ],
-    "tags": [
-      "http-request"
-    ],
-    "reveal": "always"
-  },
-  {
-    "label": "Run All HTTP Requests",
-    "command": "httpyac",
-    "args": [
-      "send",
-      "$ZED_FILE"
-    ],
-    "tags": [
-      "http-request"
-    ],
+    "label": "Cargo Fmt & Clippy",
+    "command": "cargo fmt && cargo clippy",
     "reveal": "always"
   }
 ]
