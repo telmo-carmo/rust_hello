@@ -104,8 +104,8 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
     })?;
 
     rv.iter().for_each(|ri| {
-        print!(
-            "Req ID: {}, Status: {}, Time taken (usecs): {}\n",
+        println!(
+            "Req ID: {}, Status: {}, Time taken (usecs): {}",
             ri.id, ri.status, ri.usecs
         );
     });

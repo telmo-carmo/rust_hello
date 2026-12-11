@@ -60,6 +60,7 @@ fn main() {
     let mut records: Vec<Cli1> = Vec::new();
 
     // Read records from the CSV file
+    //for (rn,result) in (1..).zip(rdr.deserialize()) {
     for result in rdr.deserialize() {
         // Process the record
         let record: Cli1 = result.unwrap();
