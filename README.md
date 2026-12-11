@@ -75,8 +75,9 @@ npx httpyac send x.http --line 15
 
 ---
 
+# to use a fixed ver of ZED:
 curl -f https://zed.dev/install.sh | ZED_VERSION=1.24.3 sh
 
- or on Ubuntu 22:
+# or to use last on Ubuntu 22 run as:
 $  WAYLAND_DISPLAY=""  zed . &
  
