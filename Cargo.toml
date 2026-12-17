@@ -19,6 +19,7 @@ hex = "0.4"
 pico-args = "0.5"
 chacha20poly1305 = "0.11"
 x25519-dalek = { version = "2", features = ["static_secrets"] }
+clap = { version = "4.6.10", features = ["derive"] }
 
 [[bin]]
 name = "encChaCha20"
@@ -31,3 +32,8 @@ path = "src/pargs.rs"
 [[bin]]
 name = "do_posts"
 path = "src/do_posts.rs"
+
+
+[[bin]]
+name = "args"
+path = "src/args.rs"

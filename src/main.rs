@@ -56,16 +56,17 @@ fn main() {
     let headers = rdr.headers().unwrap().clone();
     println!("Headers {:?}", headers);
 
-    let mut rn = 1;
+    ////let mut rn = 1;
     let mut records: Vec<Cli1> = Vec::new();
 
     // Read records from the CSV file
-    for result in rdr.deserialize() {
+    ////for result in rdr.deserialize()  {
+    for (rn, result) in (1..).zip(rdr.deserialize()) {
         // Process the record
         let record: Cli1 = result.unwrap();
         println!("{rn:03}: {:?}", record);
         records.push(record);
-        rn += 1;
+        ////rn += 1;
     }
 
     // Create a CSV writer
