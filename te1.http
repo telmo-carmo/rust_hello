@@ -6,7 +6,7 @@ Content-Type: application/json
 
 {
   "title": "foo",
-  "body": "bar",
+  "body": "Bar",
   "userId": {{$randomInt 10 1000}}
 }
 
