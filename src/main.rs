@@ -62,8 +62,6 @@ fn main() {
     // Read records from the CSV file
     ////for result in rdr.deserialize()  {
     for (rn, result) in (1..).zip(rdr.deserialize()) {
-    //for (rn,result) in (1..).zip(rdr.deserialize()) {
-    for result in rdr.deserialize() {
         // Process the record
         let record: Cli1 = result.unwrap();
         println!("{rn:03}: {:?}", record);
